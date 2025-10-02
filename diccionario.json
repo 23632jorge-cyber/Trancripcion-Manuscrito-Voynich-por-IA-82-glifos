@@ -1,0 +1,96 @@
+{
+  "glifos": [
+    {
+      "glifo": "daiin",
+      "traduccion": "Semilla de conocimiento / Vida",
+      "contexto": ["Herbolaria", "Biológica", "Cosmológica"],
+      "etimologia": "Turco 'dayan' (sostener) + Latín 'semen' (semilla)",
+      "notas": "Ancla temporal en DAI Anchor, aparece ~1000 veces."
+    },
+    {
+      "glifo": "kal",
+      "traduccion": "Soporte vital / Luz",
+      "contexto": ["Astronómica", "Herbolaria", "Balneológica", "Biológica", "Cosmológica"],
+      "etimologia": "Árabe 'qal' (base) + Griego 'kalos' (bello)",
+      "notas": "Eje estructural unificador a través de secciones."
+    },
+    {
+      "glifo": "r-b",
+      "traduccion": "Cuarto de ciclo / Fracción de luz",
+      "contexto": ["Biológica", "Cosmológica"],
+      "etimologia": "Árabe 'rubāʿ' (1/4) + Persa 'rūz' (día)",
+      "notas": "Posible sistema fraccional, aparece en f171r, f173r-f240v."
+    },
+    {
+      "glifo": "chor",
+      "traduccion": "Círculo / Luz estelar",
+      "contexto": ["Astronómica", "Cosmológica"],
+      "etimologia": "Griego 'choros' (espacio) + Latín 'lumen' (luz)",
+      "notas": "Asociado a diagramas circulares."
+    },
+    {
+      "glifo": "chol",
+      "traduccion": "Flujo acuático / Floral",
+      "contexto": ["Balneológica", "Herbolaria", "Farmacéutica"],
+      "etimologia": "Latín 'fluo' (fluir) + Náhuatl 'chōlli' (maíz/flor)",
+      "notas": "Vinculado a piscinas y plantas."
+    },
+    {
+      "glifo": "shedy",
+      "traduccion": "Flujo vital / Energía",
+      "contexto": ["Balneológica", "Biológica"],
+      "etimologia": "Hebreo 'shed' (demonio/energía) + Árabe 'shada' (irradiar)",
+      "notas": "Presente en f240v como corriente energética."
+    },
+    {
+      "glifo": "qokaiin",
+      "traduccion": "Trayectoria / Camino",
+      "contexto": ["Astronómica", "Cosmológica"],
+      "etimologia": "Turco 'yolu' (camino) + Latín 'via' (vía)",
+      "notas": "Asociado a rutas estelares en f240v."
+    },
+    {
+      "glifo": "shol",
+      "traduccion": "Órbita luminosa / Reflejo",
+      "contexto": ["Astronómica", "Cosmológica"],
+      "etimologia": "Persa 'shul' (luz) + Latín 'sol' (sol)",
+      "notas": "Complementa 'chor' en diagramas estelares."
+    },
+    {
+      "glifo": "qokar",
+      "traduccion": "Espacio vital / Contenedor",
+      "contexto": ["Herbolaria", "Farmacéutica", "Balneológica"],
+      "etimologia": "Turco 'kâr' (trabajo) + Árabe 'qāʾim' (sostén)",
+      "notas": "Estructura para mezclas o piscinas."
+    },
+    {
+      "glifo": "tchy",
+      "traduccion": "Transformación / Cambio",
+      "contexto": ["Astronómica", "Biológica"],
+      "etimologia": "Griego 'tychē' (fortuna) + Latín 'trans' (a través)",
+      "notas": "Indica procesos cíclicos."
+    },
+    {
+      "glifo": "fchedy",
+      "traduccion": "Flor lunar / Descenso",
+      "contexto": ["Herbolaria", "Cosmológica"],
+      "etimologia": "Latín 'flos' (flor) + Árabe 'fahd' (leopardo/luna)",
+      "notas": "Asociado a fases lunares."
+    },
+    {
+      "glifo": "nchy",
+      "traduccion": "Noche / Oscuridad",
+      "contexto": ["Astronómica", "Cosmológica"],
+      "etimologia": "Árabe 'layl' (noche) + Náhuatl 'nchtl' (oscuridad)",
+      "notas": "Complementa ciclos lunares."
+    },
+    {
+      "glifo": "jchy",
+      "traduccion": "Joya / Brillo",
+      "contexto": ["Astronómica", "Cosmológica"],
+      "etimologia": "Persa 'jāh' (lugar) + Latín 'jocus' (joya)",
+      "notas": "Simboliza estrellas o luz."
+    }
+    // Agrega más glifos (e.g., "arol", "kedy", "pchy") siguiendo el patrón hasta ~82.
+  ]
+}
